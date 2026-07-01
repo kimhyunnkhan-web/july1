@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kim Hyunn Khan Gallery</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:skyblue;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* 전체 화면 */
+.container{
+    width:100vw;
+    height:100vh;
+    border:8px solid red;
+    display:flex;
+    flex-direction:column;
+}
+
+/* 이미지 영역 */
+.image-area{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.image-area img{
+    max-width:85%;
+    max-height:70vh;
+    border:5px solid white;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.35);
+}
+
+/* 버튼 영역 */
+.button-area{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* 버튼 */
+button{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:14px 30px;
+    margin:0 10px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0D47A1;
+    transform:scale(1.05);
+}
+
+/* 하단 이름 */
+.footer{
+    text-align:center;
+    font-size:34px;
+    font-weight:bold;
+    color:green;
+    padding:20px;
+    text-shadow:2px 2px 3px white;
+}
+
+</style>
+
+<script>
+
+function showImage(fileName){
+
+    document.getElementById("mainImage").src =
+    "https://raw.githubusercontent.com/kimhyunnkhan-web/AX/main/" + fileName;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 초기 화면 -->
+    <div class="image-area">
+
+        <img id="mainImage"
+             src="https://raw.githubusercontent.com/kimhyunnkhan-web/AX/main/1.png"
+             alt="풍경 사진">
+
+    </div>
+
+    <!-- 버튼 -->
+    <div class="button-area">
+
+        <button onclick="showImage('4.png')">
+            버튼1
+        </button>
+
+        <button onclick="showImage('5.png')">
+            버튼2
+        </button>
+
+        <button onclick="showImage('6.png')">
+            버튼3
+        </button>
+
+    </div>
+
+    <!-- 이름 -->
+    <div class="footer">
+        kim hyunn khan
+    </div>
+
+</div>
+
+</body>
+</html>
